@@ -1,0 +1,50 @@
+[
+    {
+      "id": 1,
+      "name": "Floral Print Midi Dress",
+      "price": 6649,
+      "image": "images/dress.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Men's Classic Denim Jacket",
+      "price": 10799,
+      "image": "images/denim-jacket.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Cashmere Blend Scarf",
+      "price": 4999,
+      "image": "images/scarf.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Leather Ankle Boots",
+        "price": 15799,
+        "image": "images/boots.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Tailored Linen Blazer",
+        "price": 12499,
+        "image": "images/blazer.jpg"
+    },
+    {
+        "id": 6,
+        "name": "High-Waist Skinny Jeans",
+        "price": 7499,
+        "image": "images/jeans.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Silk Camisole Top",
+        "price": 4149,
+        "image": "images/camisole.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Chunky Knit Cardigan",
+        "price": 8299,
+        "image": "images/cardigan.jpg"
+    }
+]
